@@ -15,7 +15,7 @@ def create_database():
             )
         """)
 
-def get_information(user_input):
+def get_information():
     with sqlite3.connect("expenses.db") as conn:
         
         info = conn.execute("SELECT * FROM transactions")
